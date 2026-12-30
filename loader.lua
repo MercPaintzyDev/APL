@@ -7,4 +7,4 @@
 --   • Treat fake Roblox login / "claim reward" pages as phishing.
 -- [[ End Archive Risk Notice ]]
 
-loadstring(game:HttpGet("https://pastefy.app/A10vGKGY"))()
+loadstring(game:HttpGet("https://star-scripts.com/api/run/2AjTXV6eZWUsSJRj72ZBqq_wNc7dGAR0"))()
